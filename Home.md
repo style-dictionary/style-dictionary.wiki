@@ -10,3 +10,10 @@
 5. **Styles should be object oriented.** Styles should be extensible, structured, and reasonable. You should be able to interact with a style dictionary like any data model.
 6. **Style property names should be semantic.** If you want to have an error color for text, it should be named as such.
 7. **Fail loudly.** If you reference a property that doesn't exist or format something wrong, it should break the build. This prevents unexpected errors down the line.
+
+## Core concepts
+* [Build Process](/Build-Process)
+* Transforms
+* Formats and Templates
+* Property Structure
+* Extending
