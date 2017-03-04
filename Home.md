@@ -12,8 +12,8 @@
 7. **Fail loudly.** If you reference a property that doesn't exist or format something wrong, it should break the build. This prevents unexpected errors down the line.
 
 ## Core concepts
-* [Build Process](/Build-Process)
-* Transforms
-* Formats and Templates
-* Property Structure
-* Extending
+* [Build Process](https://github.com/amznlabs/style-dictionary/wiki/Build-Process)
+* [Transforms](https://github.com/amznlabs/style-dictionary/wiki/Transforms)
+* [Formats and Templates](https://github.com/amznlabs/style-dictionary/wiki/Formats-and-Templates)
+* [Property Structure](https://github.com/amznlabs/style-dictionary/wiki/Property-Structure)
+* [Extending](https://github.com/amznlabs/style-dictionary/wiki/Extending)
