@@ -18,3 +18,82 @@ A transform consists of 4 parts: type, name, matcher, and transformer. Transform
    }
  });
 ```
+
+## Built-in Transforms
+[lib/common/transforms.js](https://github.com/amznlabs/style-dictionary/blob/master/lib/common/transforms.js)
+
+<table>
+  <thead>
+   <tr>
+     <th>Name</th>
+     <th>Matcher</th>
+     <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3">Attribute Transforms</td>
+    </tr>
+    <tr>
+      <td>attribute/cti</td>
+      <td>all</td>
+      <td>Adds: category, type, item, subitem, state. Based on path of the property.</td>
+    </tr>
+    <tr>
+      <td>attribute/color</td>
+      <td>attributes.category === 'color'</td>
+      <td>Adds: hex, hsl, hsv, rgb, red, blue, green</td>
+    </tr>
+    <tr>
+      <td colspan="3">Name Transforms</td>
+    </tr>
+    <tr>
+      <td>name/human</td>
+      <td>n/a</td>
+      <td>padding base</td>
+    </tr>
+    <tr>
+      <td>name/cti/camel</td>
+      <td>n/a</td>
+      <td>Ex. sizePaddingBase</td>
+    </tr>
+    <tr>
+      <td>name/cti/kebab</td>
+      <td>n/a</td>
+      <td>Ex. size-padding-base</td>
+    </tr>
+    <tr>
+      <td>name/cti/snake</td>
+      <td>n/a</td>
+      <td>Ex. size_padding_base </td>
+    </tr>
+    <tr>
+      <td>name/cti/constant</td>
+      <td>n/a</td>
+      <td>Ex. SIZE_PADDING_BASE</td>
+    </tr>
+    <tr>
+      <td>name/ti/constant</td>
+      <td>n/a</td>
+      <td>Ex. PADDING_BASE</td>
+    </tr>
+    <tr>
+      <td>name/ti/pascal</td>
+      <td>n/a</td>
+      <td>Ex. SizePaddingBase </td>
+    </tr>
+    <tr>
+      <td colspan="3">Value Transforms</td>
+    </tr>
+    <tr>
+      <td>color/rgb</td>
+      <td>attributes.category === 'color'</td>
+      <td>rgb(255,255,255)</td>
+    </tr>
+    <tr>
+      <td>color/rgb</td>
+      <td>attributes.category === 'color'</td>
+      <td>rgb(255,255,255)</td>
+    </tr>
+  </tbody>
+</table>
