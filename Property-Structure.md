@@ -1,8 +1,25 @@
+Style properties are what make up a style dictionary. You can structure your properties however you want to, the only requirement is the property contains a "value" attribute. This is how the build system knows which nodes are properties as opposed to structure.
+
+```json
+{
+  "color": {
+    "font": {
+      "base":  { "value": "#111111" },
+      "inverse": {
+        "base": { "value": "#EEEEEE" }
+      }
+    }
+  }
+}
+```
+
+The above JSON snippet has 2 style properties, color.font.base and color.font.inverse.base. So you can have style properties defined at any level in the JSON structure. 
+
 ## Category / Type / Item
 
 This is not required by any means, but we feel this classification structure of style properties makes the most sense semantically. Style properties can be organized into a hierarchical tree structure with the top level, category, defining the primitive nature of the property. For example, we have the color category and every property underneath is always a color. As you proceed down the tree, you get more specific about what that color is. Is it a background color, a text color, or a border color? What kind of text color is it? You get the point. Now you can structure your property json files like simple objects:
 
-```
+```json
 {
   "size": {
     "font": {
