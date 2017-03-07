@@ -41,4 +41,51 @@ styleDictionary.buildAllPlatforms();
 ```
 
 ## Built in Formats
+[lib/common/formats.js](https://github.com/amznlabs/style-dictionary/blob/master/lib/common/formats.js)
 
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>css/variables</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>scss/variables</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>scss/icons</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>javascript/module</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>javascript/object</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>javascript/es6</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>json</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>json/asset</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>sketch/palette</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
