@@ -67,43 +67,44 @@ You must supply a name, type, and transformer function to the registerTransform 
     <tr>
       <td>name/human</td>
       <td>name</td>
-      <td>n/a</td>
+      <td>all</td>
       <td>padding base</td>
     </tr>
     <tr>
       <td>name/cti/camel</td>
       <td>name</td>
-      <td>n/a</td>
-      <td>Ex. sizePaddingBase</td>
+      <td>all</td>
+      <td>sizePaddingBase</td>
     </tr>
     <tr>
       <td>name/cti/kebab</td>
-      <td>n/a</td>
-      <td>Ex. size-padding-base</td>
+      <td>name</td>
+      <td>all</td>
+      <td>size-padding-base</td>
     </tr>
     <tr>
       <td>name/cti/snake</td>
       <td>name</td>
-      <td>n/a</td>
-      <td>Ex. size_padding_base </td>
+      <td>all</td>
+      <td>size_padding_base</td>
     </tr>
     <tr>
       <td>name/cti/constant</td>
       <td>name</td>
-      <td>n/a</td>
-      <td>Ex. SIZE_PADDING_BASE</td>
+      <td>all</td>
+      <td>SIZE_PADDING_BASE</td>
     </tr>
     <tr>
       <td>name/ti/constant</td>
       <td>name</td>
-      <td>n/a</td>
-      <td>Ex. PADDING_BASE</td>
+      <td>all</td>
+      <td>PADDING_BASE</td>
     </tr>
     <tr>
       <td>name/ti/pascal</td>
       <td>name</td>
-      <td>n/a</td>
-      <td>Ex. SizePaddingBase </td>
+      <td>all</td>
+      <td>SizePaddingBase </td>
     </tr>
     <tr>
       <td>color/rgb</td>
