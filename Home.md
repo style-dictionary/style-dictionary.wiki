@@ -1,3 +1,7 @@
+<a href="">
+  <img src="https://cloud.githubusercontent.com/assets/2113376/26018832/0433d85e-3726-11e7-8ef8-be6983e078a0.png" alt="Style Dictionary logo" title="StyleDictionary" width="100" align="right" />
+</a>
+
 > *Style once, use everywhere.*
 
 **Style Dictionary** is a system that allows you to define styles once, in a way for any platform or language to consume. A single place to create and edit your styles, and a single command exports these rules to all the places you need them - iOS, Android, CSS, JS, HTML, sketch files, style documentation, etc. It is available as a CLI through npm, but can also be used like any normal node module if you want to extend its functionality.
