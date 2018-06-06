@@ -21,7 +21,7 @@ We will be:
 * discussing features and the potential roadmap
 
 
-Please RSVP to [djb@amazon.com](mailto:djb@amazon.com) if you can make it.
+Please RSVP to [style-dictionary@amazon.com](mailto:style-dictionary@amazon.com) if you can make it.
 
 
 Thank you!
