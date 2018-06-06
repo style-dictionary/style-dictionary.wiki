@@ -1,4 +1,5 @@
 Dear style-minded friends,
+
 We are hosting a one-day-only event to make Style Dictionary even more awesome!  It will take place on Friday, June 29th at the Amazon office in Santa Cruz, CA.
 
 All you need to bring is a laptop and yourself!
