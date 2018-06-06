@@ -1,6 +1,6 @@
 Dear style-minded friends,
 
-We are hosting a one-day-only event to make Style Dictionary even more awesome!  It will take place on Friday, June 29th at the Amazon office in Santa Cruz, CA.
+We are hosting a one-day-only event to make Style Dictionary even more awesome!  It will take place on Friday, June 29th in [Santa Cruz, CA](https://www.google.com/maps/place/110+Cooper+St+%23401,+Santa+Cruz,+CA+95060/@36.9748781,-122.0281794,17z/data=!3m1!4b1!4m5!3m4!1s0x808e40261034e2b9:0x517f1a8f23b58981!8m2!3d36.9748738!4d-122.0259854).
 
 All you need to bring is a laptop and yourself!
 
