@@ -5,20 +5,20 @@ We are hosting a one-day-only event to make Style Dictionary even more awesome! 
 All you need to bring is a laptop and yourself!
 
 
-We will provide:
+**We will provide:**
 * A great place to hack away
 * Awesome folks to work with / be around
 * Food
 * Drinks
 
 
-We will be:
-* building things that use style-dictionary
-* updating our demos
-* going through github issues
-* hacking in new code
-* discussing potential architecture changes
-* discussing features and the potential roadmap
+**We will be:**
+* Building things that use Style Dictionary
+* Updating our demos
+* Going through github issues
+* Hacking in new code
+* Discussing potential architecture changes
+* Discussing features and the potential roadmap
 
 
 Please RSVP to [style-dictionary@amazon.com](mailto:style-dictionary@amazon.com) if you can make it.
@@ -27,4 +27,4 @@ Please RSVP to [style-dictionary@amazon.com](mailto:style-dictionary@amazon.com)
 Thank you!
 
 
-The Style Dictionary Team 
+The Style Dictionary Team
