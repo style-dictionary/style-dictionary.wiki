@@ -4,6 +4,9 @@ We are hosting a one-day-only event to make Style Dictionary even more awesome! 
 
 All you need to bring is a laptop and yourself!
 
+* Date: Friday, June 29th
+* Time: 9am - 5pm
+* Address: 110 Cooper St. Suite 400, Santa Cruz CA 95060
 
 **We will provide:**
 * A great place to hack away
