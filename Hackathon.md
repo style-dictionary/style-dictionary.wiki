@@ -3,11 +3,17 @@ Style Dictionary Hackathon
 Schedule
 
 9:00 - 10:00	Guests arrive, get bagels and coffee, introductions
+
 10:00 - 10:30	Overview on Style Dictionary, where it is at, how the day will be structured, QA
+
 10:30 - 12:00	Get started on projects
+
 12:00 - 1:00	Pizza
+
 1:00 - 3:30	Work on projects
+
 3:30 - 4:00	Beer with the office
+
 4:00 - 	Demo any work, finish up, hang out
 
 
